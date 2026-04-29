@@ -1,0 +1,32 @@
+# Unity core folders
+[Ll]ibrary/
+[Tt]emp/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# IDE / Editor
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.tmp
+*.pidb
+*.booproj
+*.svd
+*.vsconfig
+
+# Build artifacts
+obj/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Optional large files
+*.mp4
+*.zip
+*.rar
